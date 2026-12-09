@@ -5,18 +5,18 @@
   },
   "State Street SPDR Portfolio MSCI Global Stock Market ETF": {
     "code": "SPGM US EQUITY",
-    "weight": 28.54
+    "weight": 28.55
   },
   "iShares MSCI ACWI ETF": {
     "code": "ACWI US EQUITY",
-    "weight": 28.14
+    "weight": 28.11
   },
   "iShares MSCI World ETF": {
     "code": "URTH US EQUITY",
-    "weight": 13.9
+    "weight": 13.91
   },
   "현금": {
     "code": "",
-    "weight": 0.69
+    "weight": 0.7
   }
 }
