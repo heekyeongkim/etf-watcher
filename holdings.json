@@ -1,15 +1,15 @@
 {
   "Vanguard Total World Stock ETF": {
     "code": "VT US EQUITY",
-    "weight": 28.74
+    "weight": 28.73
   },
   "State Street SPDR Portfolio MSCI Global Stock Market ETF": {
     "code": "SPGM US EQUITY",
-    "weight": 28.55
+    "weight": 28.53
   },
   "iShares MSCI ACWI ETF": {
     "code": "ACWI US EQUITY",
-    "weight": 28.11
+    "weight": 28.13
   },
   "iShares MSCI World ETF": {
     "code": "URTH US EQUITY",
@@ -17,6 +17,6 @@
   },
   "현금": {
     "code": "",
-    "weight": 0.7
+    "weight": 0.69
   }
 }
